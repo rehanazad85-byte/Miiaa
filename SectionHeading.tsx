@@ -1,0 +1,4 @@
+import { BedDouble, Cloud, PackageOpen, PoundSterling } from "lucide-react";
+import { Button } from "@/components/ui/Button";
+const options = [[Cloud,"Comfort","Soft, medium or firm?"],[PackageOpen,"Storage","Ottoman, drawers or none?"],[BedDouble,"Style","Modern, classic or luxurious?"],[PoundSterling,"Budget","Choose your ideal range"]] as const;
+export function BedFinder() { return <section className="bed-finder"><div className="shell bed-finder__inner"><div className="bed-finder__intro"><p className="eyebrow">A better night starts here</p><h2>Find your perfect bed<br />in 60 seconds</h2><p>Answer four quick questions and we’ll recommend where to begin.</p><Button>Get Recommendations</Button></div><div className="bed-finder__options">{options.map(([Icon,title,text]) => <button key={title} type="button"><Icon /><strong>{title}</strong><span>{text}</span></button>)}</div></div></section>; }

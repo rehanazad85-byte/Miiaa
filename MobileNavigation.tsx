@@ -1,0 +1,2 @@
+import { ArrowRight } from "lucide-react";
+export function Newsletter() { return <section className="newsletter"><div><p className="eyebrow">The Miiaa edit</p><h2>Be the first to know</h2><p>New collections, considered interiors and exclusive offers, delivered occasionally.</p></div><form><label className="sr-only" htmlFor="email">Email address</label><input id="email" type="email" placeholder="Your email address" /><button type="button">Subscribe <ArrowRight /></button></form></section>; }
