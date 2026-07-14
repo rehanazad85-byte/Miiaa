@@ -1,4 +1,7 @@
-import { Heart, Star } from "lucide-react";
-import Image from "next/image";
-import type { Product } from "@/data/products";
-export function ProductCard({ product }: { product: Product }) { return <article className="product-card"><div className="product-card__image"><Image src={product.image} alt={product.name} fill sizes="(max-width: 600px) 75vw, (max-width: 1000px) 38vw, 24vw" />{product.badge && <span>{product.badge}</span>}<button aria-label={`Add ${product.name} to wishlist`}><Heart /></button></div><div className="product-card__copy"><h3>{product.name}</h3><p>From <strong>£{product.price}</strong></p><div className="rating" aria-label="Customer rating placeholder"><span>{[0,1,2,3,4].map(i => <Star key={i} fill="currentColor" />)}</span><small>Reviews coming soon</small></div></div></article>; }
+import type { NextConfig } from "next";
+
+const nextConfig: NextConfig = {
+  images: { remotePatterns: [{ protocol: "https", hostname: "images.unsplash.com" }] },
+};
+
+export default nextConfig;

@@ -1,3 +1,6 @@
-import Image from "next/image";
-import Link from "next/link";
-export function InspirationCard({ title, image }: { title: string; image: string }) { return <Link className="inspiration-card" href="/inspiration"><Image src={image} alt={`${title} inspiration`} fill sizes="(max-width: 700px) 85vw, 33vw" /><span>{title}<b aria-hidden="true">↗</b></span></Link>; }
+/// <reference types="next" />
+/// <reference types="next/image-types/global" />
+/// <reference path="./.next/types/routes.d.ts" />
+
+// NOTE: This file should not be edited
+// see https://nextjs.org/docs/app/api-reference/config/typescript for more information.

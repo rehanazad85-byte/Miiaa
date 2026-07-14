@@ -1,3 +1,11 @@
-import { ArrowRight } from "lucide-react";
-import Link from "next/link";
-export function AdviceCard({ title, number }: { title: string; number: string }) { return <Link href="/advice" className="advice-card"><span>{number}</span><h3>{title}</h3><ArrowRight /></Link>; }
+import { FlatCompat } from "@eslint/eslintrc";
+import path from "node:path";
+import { fileURLToPath } from "node:url";
+
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const compat = new FlatCompat({ baseDirectory: __dirname });
+const config = [
+  { ignores: [".next/**", "node_modules/**", "next-env.d.ts"] },
+  ...compat.extends("next/core-web-vitals", "next/typescript"),
+];
+export default config;
